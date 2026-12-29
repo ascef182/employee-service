@@ -16,7 +16,7 @@ A small RESTful web service built with **Java** and **Spring Boot** that manages
 | 1 | Write a proposal for a RESTful web service | Done |
 | 2 | Build a basic RESTful web service | Done |
 | 3 | Upload JSON data | Done |
-| 4 | Create unit tests | Done (branch `test/unit-tests`) |
+| 4 | Create unit tests | Done |
 
 ## Getting started
 
@@ -169,7 +169,7 @@ Data is kept in memory, so it is lost when the app restarts.
 
 ### Task 4: Unit tests
 
-Developed on the `test/unit-tests` branch. The suite has **15 tests** and runs in a few seconds.
+The suite has **15 tests** and runs in a few seconds.
 
 ```bash
 ./gradlew cleanTest test
